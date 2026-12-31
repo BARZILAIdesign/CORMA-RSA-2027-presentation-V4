@@ -23,9 +23,9 @@ html[data-portrait] [data-label="Hall Map"]>div:nth-of-type(1)>div:nth-of-type(2
 html[data-portrait] [data-label="Hall Map"]>div:nth-of-type(1)>div:last-child{margin-top:44px!important;gap:110px!important}
 html[data-portrait] [data-label="Hall Map"]>div:nth-of-type(1)>div:last-child>div>div:last-child{font-size:28px!important}
 html[data-portrait] [data-label="Hall Map"]>div:nth-of-type(2){--k:min(1,calc((var(--Hn) - 960)/943));left:50%!important;top:760px!important;width:871px!important;height:822px!important;transform-origin:50% 0;animation:none!important;transform:translateX(-50%) scale(var(--mk,1.15))}
-html[data-portrait] [data-label="Design Proposal A"]>div:first-of-type,html[data-portrait] [data-label="Design Proposal B"]>div:first-of-type{left:72px!important;right:72px!important}
-html[data-portrait] [data-label="Design Proposal A"]>div:first-of-type>div:first-child,html[data-portrait] [data-label="Design Proposal B"]>div:first-of-type>div:first-child{font-size:36px!important}
-html[data-portrait] [data-label="Design Proposal A"] h2,html[data-portrait] [data-label="Design Proposal B"] h2{font-size:118px!important}
+html[data-portrait] [data-label="Design Proposal A"]>div:first-of-type,html[data-portrait] [data-label="Design Proposal B"]>div:first-of-type,html[data-portrait] [data-label="Design Proposal C"]>div:first-of-type{left:72px!important;right:72px!important}
+html[data-portrait] [data-label="Design Proposal A"]>div:first-of-type>div:first-child,html[data-portrait] [data-label="Design Proposal B"]>div:first-of-type>div:first-child,html[data-portrait] [data-label="Design Proposal C"]>div:first-of-type>div:first-child{font-size:36px!important}
+html[data-portrait] [data-label="Design Proposal A"] h2,html[data-portrait] [data-label="Design Proposal B"] h2,html[data-portrait] [data-label="Design Proposal C"] h2{font-size:118px!important}
 html[data-portrait] [data-label$="Layout"]>div:nth-of-type(1){left:72px!important;width:936px!important;top:220px!important;height:calc(var(--H) - 440px)!important}
 html[data-portrait] [data-label$="Layout"] h2{font-size:100px!important}
 html[data-portrait] [data-label$="Layout"]>div:nth-of-type(1)>div:last-child{margin-top:auto!important;gap:34px!important;font-size:42px!important}
@@ -48,6 +48,13 @@ html[data-portrait] section>img[data-src*="corma/b-view-2"]{height:min(740px,cal
 html[data-portrait] section>img[data-src*="corma/b-view-3"]{height:min(960px,calc(100% - 390px))!important;object-position:51% 50%!important}
 html[data-portrait] section>img[data-src*="corma/b-view-4"]{height:min(854px,calc(100% - 390px))!important;object-position:66.7% 50%!important}
 html[data-portrait] section>img[data-src*="corma/b-view-5"]{height:min(833px,calc(100% - 390px))!important;object-position:61.5% 50%!important}
+html[data-portrait] section>img[data-src*="corma/c-view-1"]{height:min(788px,calc(100% - 390px))!important;object-position:54.8% 50%!important}
+html[data-portrait] section>img[data-src*="corma/c-view-2"]{height:min(1215px,calc(100% - 390px))!important;object-position:58.3% 50%!important}
+html[data-portrait] section>img[data-src*="corma/c-view-3"]{height:min(1296px,calc(100% - 390px))!important;object-position:47.5% 50%!important}
+html[data-portrait] section>img[data-src*="corma/c-view-4"]{height:min(897px,calc(100% - 390px))!important;object-position:40.3% 50%!important}
+html[data-portrait] section>img[data-src*="corma/c-view-5"]{height:min(933px,calc(100% - 390px))!important;object-position:40.3% 50%!important}
+html[data-portrait] section>img[data-src*="corma/c-view-6"]{height:min(1296px,calc(100% - 390px))!important;object-position:44.3% 50%!important}
+html[data-portrait] section>img[data-src*="corma/c-view-7"]{height:min(1166px,calc(100% - 390px))!important;object-position:48.5% 50%!important}
 html[data-portrait] [data-label="Index"]>div:first-of-type{left:72px!important;right:72px!important;top:210px!important}
 html[data-portrait] [data-label="Index"] h2{font-size:104px!important;margin-bottom:90px!important}
 html[data-portrait] [data-label="Index"] button{grid-template-columns:96px 1fr auto!important;gap:16px!important;padding:var(--ip,56px) 0!important}
